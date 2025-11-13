@@ -1,0 +1,45 @@
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Build outputs
+/build/
+/out/
+/bin/
+/target/
+
+# Gradle
+/.gradle/
+/gradle-app.setting
+
+# If you add the Gradle wrapper, keep gradle/wrapper and gradlew files committed
+# (do NOT ignore gradle/wrapper/** or gradlew*)
+
+# IDEs and editors
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives (built artifacts should live under /build which is already ignored)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Temporary files
+*.swp
+*.swo
+~$*
+*.tmp
+
+

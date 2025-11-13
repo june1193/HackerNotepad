@@ -1,0 +1,41 @@
+plugins {
+	id 'java'
+	id 'application'
+}
+
+group = 'com.entropy'
+version = '1.0.0'
+
+java {
+	withSourcesJar()
+}
+
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+
+application {
+	mainClass = 'com.entropy.hackernotepad.HackerNotepad'
+}
+
+repositories {
+	mavenCentral()
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+}
+
+jar {
+	manifest {
+		attributes(
+			'Main-Class': application.mainClass.get()
+		)
+	}
+	// Include the font from the project root inside the JAR under /fonts
+	from('.') {
+		include 'DungGeunMo.ttf'
+		into 'fonts'
+	}
+}
+
+
